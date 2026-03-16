@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "prId": 5,
+    "repository": "AutomationProject",
+    "project": "AutomationProject",
+    "organization": "Geek-Grove",
+    "sourceBranch": "refs/heads/TestWebHook",
+    "targetBranch": "refs/heads/Development",
+    "title": "Updated Readme.md",
+    "description": "Updated Readme.md",
+    "author": "Lou Groenewald",
+    "creationDate": "2026-03-16T12:39:52.377Z",
+    "status": "active"
+  },
+  "changedFiles": [],
+  "reviewInstructions": "Review this pull request for:\n- Logic issues and bugs\n- Coding standards compliance\n- Redundant or duplicate code\n- Unused imports, variables, or methods\n- Null safety issues\n- Simplification opportunities\n- Reuse/generic refactoring opportunities\n- Localization or i18n concerns\n- Maintainability concerns\n\nReturn findings in JSON format with severity (low/medium/high), category, file path, line number, and specific comments.",
+  "workspacePath": "ado-reviews/AutomationProject/AutomationProject/pr-5/iteration-1",
+  "reviewDate": "2026-03-16T12:39:52.377Z"
+}
