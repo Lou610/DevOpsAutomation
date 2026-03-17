@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "prId": 9,
+    "repository": "AutomationProject",
+    "project": "AutomationProject",
+    "organization": "Geek-Grove",
+    "sourceBranch": "refs/heads/AddedCode",
+    "targetBranch": "refs/heads/Development",
+    "title": "Small Demo for Nuno ",
+    "description": "Small demo for Nuno on the new flow and how the automation of PR reviews will happen",
+    "author": "Lou Groenewald",
+    "creationDate": "2026-03-17T09:06:48.820Z",
+    "status": "active"
+  },
+  "changedFiles": [],
+  "rawApiResponses": {
+    "prDetailsType": "string",
+    "changedFilesType": "string",
+    "prDetailsKeys": [],
+    "changedFilesKeys": []
+  },
+  "reviewInstructions": "Review this pull request for:\n- Logic issues and bugs\n- Coding standards compliance\n- Redundant or duplicate code\n- Unused imports, variables, or methods\n- Null safety issues\n- Simplification opportunities\n- Reuse/generic refactoring opportunities\n- Localization or i18n concerns\n- Maintainability concerns\n\nReturn findings in JSON format with severity (low/medium/high), category, file path, line number, and specific comments.",
+  "workspacePath": "ado-reviews/AutomationProject/AutomationProject/pr-9/iteration-1",
+  "reviewDate": "2026-03-17T09:06:48.821Z"
+}
